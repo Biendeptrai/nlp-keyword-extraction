@@ -1,0 +1,94 @@
+[
+  {
+    "job_id": "job-001",
+    "clean_text": "chúng tôi đang tìm kiếm kinh doanh kỹ năng giao tiếp tốt khả năng làm việc nhóm kinh nghiệm bán hàng tinh thần trách nhiệm cao chủ động việc khả năng xử lý tình huống linh hoạt ngoài ra ưu tiên kinh nghiệm lĩnh vực marketing chăm sóc khách hàng",
+    "keywords": [
+      {
+        "keyword": "kinh",
+        "score": 0.06
+      },
+      {
+        "keyword": "năng",
+        "score": 0.06
+      },
+      {
+        "keyword": "hàng",
+        "score": 0.0562
+      },
+      {
+        "keyword": "khả",
+        "score": 0.04
+      },
+      {
+        "keyword": "việc",
+        "score": 0.04
+      },
+      {
+        "keyword": "nghiệm",
+        "score": 0.04
+      },
+      {
+        "keyword": "đang",
+        "score": 0.0281
+      },
+      {
+        "keyword": "tìm",
+        "score": 0.0281
+      },
+      {
+        "keyword": "kiếm",
+        "score": 0.0281
+      },
+      {
+        "keyword": "doanh",
+        "score": 0.0281
+      }
+    ]
+  },
+  {
+    "job_id": "job-002",
+    "clean_text": "chúng tôi tuyển lập trình python kinh nghiệm làm việc pandas numpy thư viện xử lý dữ liệu khả năng phân tích dữ liệu xây dựng báo cáo làm việc hệ thống dữ liệu lớn kinh nghiệm về machine learning deep learning lợi thế",
+    "keywords": [
+      {
+        "keyword": "liệu",
+        "score": 0.0958
+      },
+      {
+        "keyword": "learning",
+        "score": 0.0639
+      },
+      {
+        "keyword": "kinh",
+        "score": 0.0455
+      },
+      {
+        "keyword": "nghiệm",
+        "score": 0.0455
+      },
+      {
+        "keyword": "làm",
+        "score": 0.0455
+      },
+      {
+        "keyword": "việc",
+        "score": 0.0455
+      },
+      {
+        "keyword": "tuyển",
+        "score": 0.0319
+      },
+      {
+        "keyword": "lập",
+        "score": 0.0319
+      },
+      {
+        "keyword": "trình",
+        "score": 0.0319
+      },
+      {
+        "keyword": "python",
+        "score": 0.0319
+      }
+    ]
+  }
+]

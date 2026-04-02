@@ -1,0 +1,10 @@
+[
+  {
+    "job_id": "job-001",
+    "main_content": "Công ty chúng tôi đang tìm kiếm nhân viên kinh doanh có kỹ năng giao tiếp tốt, khả năng làm việc nhóm và kinh nghiệm bán hàng. Ứng viên cần có tinh thần trách nhiệm cao, chủ động trong công việc và khả năng xử lý tình huống linh hoạt. Ngoài ra, công ty ưu tiên các ứng viên có kinh nghiệm trong lĩnh vực marketing và chăm sóc khách hàng."
+  },
+  {
+    "job_id": "job-002",
+    "main_content": "Chúng tôi cần tuyển lập trình viên Python có kinh nghiệm làm việc với Pandas, NumPy và các thư viện xử lý dữ liệu. Ứng viên cần có khả năng phân tích dữ liệu, xây dựng báo cáo và làm việc với hệ thống dữ liệu lớn. Kinh nghiệm về machine learning và deep learning là một lợi thế."
+  }
+]
